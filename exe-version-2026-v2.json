@@ -1,0 +1,9 @@
+{
+  "version": "2.1.6",
+  "url": "https://github.com/BearUongMilo/BearUongMilo-Update/releases/download/v2.1.6/BearUongMilo.exe",
+  "sha256": "db4b2beee4668b00b0cab31064c9bacddfb9030a74857718edb80dbe467c76a9",
+  "size": 192250218,
+  "published_at": "2026-12-04T01:55:29.347708+00:00",
+  "changelog": "BearUongMilo 2.1.6\n\nCập nhật bộ logo và icon BearUongMilo mới (taskbar, splash, activation, avatar) và xoay khóa ký kênh cập nhật mới.\n\nTải BearUongMilo.exe rồi mở trực tiếp.\nWindows 10/11 x64 cần Microsoft Edge WebView2 Runtime.\nDữ liệu ứng dụng được lưu trong Documents/BearUongMilo.",
+  "signature": "qPgjBlDrgKwS6rRwHHO8NGuNzPEMxin5U6IhcL1cpCDgDLlisXh9inSqCV04fHolt3yASXtIAUQAQpRofb8zAg=="
+}
