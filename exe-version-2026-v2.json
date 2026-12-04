@@ -1,9 +1,9 @@
 {
-  "version": "2.1.6",
-  "url": "https://github.com/BearUongMilo/BearUongMilo-Update/releases/download/v2.1.6/BearUongMilo.exe",
-  "sha256": "db4b2beee4668b00b0cab31064c9bacddfb9030a74857718edb80dbe467c76a9",
-  "size": 192250218,
-  "published_at": "2026-12-04T01:55:29.347708+00:00",
-  "changelog": "BearUongMilo 2.1.6\n\nCập nhật bộ logo và icon BearUongMilo mới (taskbar, splash, activation, avatar) và xoay khóa ký kênh cập nhật mới.\n\nTải BearUongMilo.exe rồi mở trực tiếp.\nWindows 10/11 x64 cần Microsoft Edge WebView2 Runtime.\nDữ liệu ứng dụng được lưu trong Documents/BearUongMilo.",
-  "signature": "qPgjBlDrgKwS6rRwHHO8NGuNzPEMxin5U6IhcL1cpCDgDLlisXh9inSqCV04fHolt3yASXtIAUQAQpRofb8zAg=="
+  "version": "2.1.7",
+  "url": "https://github.com/BearUongMilo/BearUongMilo-Update/releases/download/v2.1.7/BearUongMilo.exe",
+  "sha256": "ae8c9ab883eab53a04d12f37803f901063e2152aebd8dfa6d7f6398b0410bf8f",
+  "size": 192618538,
+  "published_at": "2026-12-04T13:05:05.011794+00:00",
+  "changelog": "BearUongMilo 2.1.7\n\n- Sửa lỗi crash \"Tiến trình Workflow đã đóng.\" khi kích hoạt bản quyền trên máy Windows N/KN, Windows Lite/Ghost, Windows Server hoặc VPS thiếu Media Feature Pack (MFPlat.DLL): chuyển runtime OpenCV sang opencv-python-headless==5.0.0.93 (không phụ thuộc Media Foundation).\n- Đóng gói sẵn các DLL MSVC C++ runtime (msvcp140*.dll) cạnh python.exe để ổn định hơn trên máy sạch chưa cài Visual C++ Redistributable.\n- Gia cố watchdog tiến trình Workflow không tự thoát oan khi phần mềm bảo mật chặn kiểm tra tiến trình cha (AccessDenied).\n\nTải BearUongMilo.exe rồi mở trực tiếp.\nWindows 10/11 x64 cần Microsoft Edge WebView2 Runtime.\nDữ liệu ứng dụng được lưu trong Documents/BearUongMilo.",
+  "signature": "Pu6WDQ3dB4he2t5Mcd/n6OEPTD0OwEFtdM0KNvujf9tSC+qUKmRconZmetdI0ctUtTC2nRx3pvBOho76fHstDg=="
 }
